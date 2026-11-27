@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Q3 Multi-Step Form</title><link rel="stylesheet" href="styles.css"></head>
+<body><main><h1>Three-Step Registration Form</h1><p id="stepLabel">Step 1 of 3</p>
+<form id="multiStepForm" novalidate>
+<section class="step"><label>Name<br><input id="name" autocomplete="name" required></label><p class="error" id="nameError"></p></section>
+<section class="step hidden"><label>Email<br><input id="email" type="email" autocomplete="email" required></label><p class="error" id="emailError"></p></section>
+<section class="step hidden"><label>Password<br><input id="password" type="password" autocomplete="new-password" required></label><p class="error" id="passwordError"></p></section>
+<button type="button" id="backButton" class="secondary" disabled>Back</button><button type="button" id="nextButton">Next</button>
+</form><section id="summary" class="hidden"><h2>Registration Summary</h2><p id="summaryContent"></p><button id="restartButton" class="secondary">Start Again</button></section></main><script src="Q3.js"></script></body></html>

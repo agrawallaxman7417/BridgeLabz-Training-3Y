@@ -1,0 +1,75 @@
+/* Shared styles for Assignment 7 */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 28px;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+}
+main {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 24px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 14px rgba(0,0,0,.08);
+}
+h1 { margin-top: 0; }
+input, textarea, button {
+    font: inherit;
+    padding: 10px 12px;
+    margin: 5px 4px 5px 0;
+}
+button { cursor: pointer; border: 0; border-radius: 6px; background: #2457c5; color: white; }
+button.secondary { background: #687386; }
+button.danger { background: #c62828; }
+input, textarea { border: 1px solid #bbb; border-radius: 6px; }
+.message { margin-top: 12px; }
+.error { color: #c62828; font-size: .9rem; }
+.success { color: #16803c; font-weight: bold; }
+.hidden { display: none !important; }
+ul { padding-left: 22px; }
+li { margin: 10px 0; }
+
+/* Q1 */
+#emptyMessage { color: #687386; }
+.edit-input { width: min(260px, 55%); }
+
+/* Q4 themes */
+body.theme-light { background: #f4f6f9; color: #222; }
+body.theme-light main { background: #fff; }
+body.theme-dark { background: #171923; color: #f5f5f5; }
+body.theme-dark main { background: #282c3a; }
+body.theme-dark input, body.theme-dark textarea { background: #363b4d; color: white; }
+body.theme-blue { background: #dceeff; color: #12345a; }
+body.theme-blue main { background: #f2f8ff; }
+
+/* Q5 */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.gallery img { width: 100%; height: 150px; object-fit: cover; cursor: pointer; border-radius: 8px; }
+.modal { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(0,0,0,.8); }
+.modal-content { position: relative; max-width: 90vw; max-height: 90vh; padding: 12px; background: white; border-radius: 8px; }
+.modal-content img { display: block; max-width: 85vw; max-height: 80vh; object-fit: contain; }
+.close-button { position: absolute; top: 4px; right: 4px; z-index: 1; padding: 4px 10px; font-size: 24px; }
+
+/* Q6 */
+table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+
+/* Q7 */
+.tracking-box { position: relative; width: 400px; height: 400px; max-width: 100%; border: 2px solid #333; background: #f8fafc; overflow: hidden; }
+.red-dot { position: absolute; width: 12px; height: 12px; border-radius: 50%; background: red; transform: translate(-50%, -50%); pointer-events: none; }
+
+/* Q8 */
+.dropdown { position: relative; display: inline-block; }
+.dropdown-options { position: absolute; z-index: 2; top: 100%; left: 0; min-width: 190px; margin: 4px 0 0; padding: 6px; list-style: none; background: white; border: 1px solid #ccc; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,.12); }
+.dropdown-options li { margin: 0; }
+.dropdown-options button { display: block; width: 100%; text-align: left; background: white; color: #222; }
+.dropdown-options button:hover { background: #eaf0ff; }
+@media (max-width: 600px) {
+    body { padding: 12px; }
+    main { padding: 16px; }
+    .gallery { grid-template-columns: repeat(2, 1fr); }
+    .gallery img { height: 120px; }
+}
