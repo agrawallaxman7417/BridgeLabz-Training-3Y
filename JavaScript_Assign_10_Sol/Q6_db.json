@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "email": "aarav@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Priya Singh",
+      "email": "priya@example.com"
+    },
+    {
+      "id": 3,
+      "name": "Rohan Verma",
+      "email": "rohan@example.com"
+    },
+    {
+      "id": 4,
+      "name": "Meera Gupta",
+      "email": "meera@example.com"
+    },
+    {
+      "id": 5,
+      "name": "Kabir Khan",
+      "email": "kabir@example.com"
+    }
+  ]
+}

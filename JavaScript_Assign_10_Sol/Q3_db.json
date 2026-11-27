@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Complete API assignment",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Review JavaScript notes",
+      "priority": "medium",
+      "completed": false
+    },
+    {
+      "id": 3,
+      "title": "Organize project folder",
+      "priority": "low",
+      "completed": true
+    },
+    {
+      "id": 4,
+      "title": "Practice AJAX requests",
+      "priority": "high",
+      "completed": true
+    },
+    {
+      "id": 5,
+      "title": "Prepare for lab assessment",
+      "priority": "medium",
+      "completed": false
+    }
+  ]
+}
